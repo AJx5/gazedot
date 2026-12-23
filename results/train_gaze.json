@@ -1,0 +1,69 @@
+{
+ "args": {
+  "name": "gaze",
+  "steps": 2500,
+  "batch": 192,
+  "lr": 0.002,
+  "eyes": 2,
+  "no_pose": false,
+  "threads": 2
+ },
+ "params": 80226,
+ "log": [
+  {
+   "step": 1,
+   "error_deg": 17.419,
+   "seconds": 0
+  },
+  {
+   "step": 250,
+   "error_deg": 4.769,
+   "seconds": 74
+  },
+  {
+   "step": 500,
+   "error_deg": 3.341,
+   "seconds": 156
+  },
+  {
+   "step": 750,
+   "error_deg": 2.892,
+   "seconds": 239
+  },
+  {
+   "step": 1000,
+   "error_deg": 2.704,
+   "seconds": 321
+  },
+  {
+   "step": 1250,
+   "error_deg": 2.573,
+   "seconds": 407
+  },
+  {
+   "step": 1500,
+   "error_deg": 2.495,
+   "seconds": 496
+  },
+  {
+   "step": 1750,
+   "error_deg": 2.402,
+   "seconds": 586
+  },
+  {
+   "step": 2000,
+   "error_deg": 2.383,
+   "seconds": 671
+  },
+  {
+   "step": 2250,
+   "error_deg": 2.342,
+   "seconds": 751
+  },
+  {
+   "step": 2500,
+   "error_deg": 2.326,
+   "seconds": 830
+  }
+ ]
+}

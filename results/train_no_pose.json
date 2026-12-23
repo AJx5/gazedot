@@ -1,0 +1,69 @@
+{
+ "args": {
+  "name": "no_pose",
+  "steps": 2500,
+  "batch": 192,
+  "lr": 0.002,
+  "eyes": 2,
+  "no_pose": true,
+  "threads": 1
+ },
+ "params": 80226,
+ "log": [
+  {
+   "step": 1,
+   "error_deg": 17.357,
+   "seconds": 1
+  },
+  {
+   "step": 250,
+   "error_deg": 5.02,
+   "seconds": 144
+  },
+  {
+   "step": 500,
+   "error_deg": 3.298,
+   "seconds": 281
+  },
+  {
+   "step": 750,
+   "error_deg": 2.906,
+   "seconds": 414
+  },
+  {
+   "step": 1000,
+   "error_deg": 2.733,
+   "seconds": 645
+  },
+  {
+   "step": 1250,
+   "error_deg": 2.627,
+   "seconds": 868
+  },
+  {
+   "step": 1500,
+   "error_deg": 2.515,
+   "seconds": 1005
+  },
+  {
+   "step": 1750,
+   "error_deg": 2.427,
+   "seconds": 1130
+  },
+  {
+   "step": 2000,
+   "error_deg": 2.399,
+   "seconds": 1268
+  },
+  {
+   "step": 2250,
+   "error_deg": 2.351,
+   "seconds": 1406
+  },
+  {
+   "step": 2500,
+   "error_deg": 2.347,
+   "seconds": 1542
+  }
+ ]
+}

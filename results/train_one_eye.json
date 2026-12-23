@@ -1,0 +1,69 @@
+{
+ "args": {
+  "name": "one_eye",
+  "steps": 2500,
+  "batch": 192,
+  "lr": 0.002,
+  "eyes": 1,
+  "no_pose": false,
+  "threads": 1
+ },
+ "params": 76130,
+ "log": [
+  {
+   "step": 1,
+   "error_deg": 17.713,
+   "seconds": 1
+  },
+  {
+   "step": 250,
+   "error_deg": 5.698,
+   "seconds": 110
+  },
+  {
+   "step": 500,
+   "error_deg": 4.165,
+   "seconds": 217
+  },
+  {
+   "step": 750,
+   "error_deg": 3.757,
+   "seconds": 327
+  },
+  {
+   "step": 1000,
+   "error_deg": 3.609,
+   "seconds": 430
+  },
+  {
+   "step": 1250,
+   "error_deg": 3.432,
+   "seconds": 626
+  },
+  {
+   "step": 1500,
+   "error_deg": 3.35,
+   "seconds": 778
+  },
+  {
+   "step": 1750,
+   "error_deg": 3.262,
+   "seconds": 930
+  },
+  {
+   "step": 2000,
+   "error_deg": 3.218,
+   "seconds": 1032
+  },
+  {
+   "step": 2250,
+   "error_deg": 3.175,
+   "seconds": 1134
+  },
+  {
+   "step": 2500,
+   "error_deg": 3.158,
+   "seconds": 1242
+  }
+ ]
+}
