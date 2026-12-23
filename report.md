@@ -83,4 +83,4 @@ A tiny network, exact geometry and six calibration numbers make a working gaze t
 
 ## GitHub Repository
 
-Not pushed yet. Planned: github.com/AJx5/gazedot
+https://github.com/AJx5/gazedot
